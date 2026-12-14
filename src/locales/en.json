@@ -1,0 +1,404 @@
+{
+  "brand": {
+    "name": "SINETS",
+    "displayName": "SINETS SOLUTIONS",
+    "legalName": "SMART INTEGRATION & NETWORK SOLUTIONS",
+    "tagline": "Seamlessly Connecting Your World",
+    "country": "Kingdom of Saudi Arabia",
+    "city": "Dammam",
+    "region": "Eastern Province",
+    "fullAddress": "Building No. 5461, King Abdulaziz Road, Dammam, Saudi Arabia",
+    "street": "Building No. 5461, King Abdulaziz Road",
+    "hqLabel": "Dammam Headquarters",
+    "loading": "Loading SINETS"
+  },
+  "nav": {
+    "primaryLabel": "Primary Navigation",
+    "skipToMain": "Skip to main content",
+    "home": "Home",
+    "about": "About Us",
+    "services": "Services",
+    "industries": "Industries",
+    "projects": "Projects",
+    "clients": "Clients & Partners",
+    "news": "News & Insights",
+    "careers": "Careers",
+    "contact": "Contact Us",
+    "cta": "Consultation",
+    "ctaFull": "Request a Consultation",
+    "allServices": "Explore All 20 Services",
+    "servicesDropdownTag": "20 Enterprise Technology Capabilities",
+    "projectsDropdownTag": "Deployments Across Saudi Arabia",
+    "allCaseStudies": "All Project Case Studies",
+    "mobileNavTitle": "Navigation",
+    "openMenu": "Open navigation menu",
+    "closeMenu": "Close navigation menu",
+    "switchLanguage": "Switch language to Arabic",
+    "langShort": "العربية",
+    "company": "Company"
+  },
+  "hero": {
+    "eyebrow": "Enterprise Technology & Systems Integration — Saudi Arabia",
+    "headlineLine1": "Intelligent Infrastructure.",
+    "headlineLine2": "Seamless Connectivity.",
+    "description": "SMART INTEGRATION & NETWORK SOLUTIONS (SINETS) architects, deploys, and supports enterprise IT infrastructure, high-availability networks, cyber security, cloud platforms, and smart ELV ecosystems from Dammam across the Kingdom of Saudi Arabia.",
+    "primaryCta": "Explore Capabilities",
+    "secondaryCta": "Schedule a Consultation",
+    "statusTag": "Dammam, KSA — Operating Nationwide",
+    "disciplinesLabel": "Technology Lines",
+    "disciplinesValue": "20 Capabilities",
+    "sectorsLabel": "Industries Served",
+    "sectorsValue": "10 Sectors",
+    "scrollCue": "Scroll to explore",
+    "pillarStrip": "Networking • Cloud & Compute • Cyber Security • Smart ELV"
+  },
+  "home": {
+    "intro": {
+      "index": "01",
+      "eyebrow": "Who We Are",
+      "headline": "Engineering resilient digital foundations for modern Saudi enterprises.",
+      "p1": "SMART INTEGRATION & NETWORK SOLUTIONS (SINETS) is an enterprise technology solutions provider headquartered in Dammam, Saudi Arabia. We deliver reliable, scalable, and future-ready IT infrastructure, networking, security, ELV, and smart technology systems for organizations of every scale.",
+      "p2": "Our certified engineers design, integrate, and maintain mission-critical environments that elevate operational continuity, cyber resilience, and connected performance across the Kingdom.",
+      "link": "Discover Our Story",
+      "missionLabel": "Our Mission",
+      "mission": "Deliver innovative, reliable, and cost-effective technology solutions that empower businesses.",
+      "visionLabel": "Our Vision",
+      "vision": "Become one of the leading technology solution providers in the Middle East through innovation, quality, and customer satisfaction."
+    },
+    "services": {
+      "index": "02",
+      "eyebrow": "Technology Capabilities",
+      "title": "Four integrated disciplines. Twenty specialized solutions.",
+      "description": "From optical fiber backbones and enterprise cloud compute to next-generation perimeter defense and unified ELV command rooms — engineered as one cohesive ecosystem.",
+      "viewAll": "View All 20 Services",
+      "exploreDiscipline": "Explore Discipline",
+      "viewService": "Service Details",
+      "capabilitiesCount": "Capabilities"
+    },
+    "architecture": {
+      "index": "03",
+      "eyebrow": "Technology Architecture",
+      "title": "How SINETS unifies every layer of enterprise technology.",
+      "description": "Every deployment follows a disciplined four-layer integration model — connecting physical optical pathways, core compute, cyber defense, and 24/7 lifecycle stewardship.",
+      "layers": [
+        {
+          "code": "L1",
+          "name": "Physical & Optical Connectivity",
+          "detail": "Cat6A copper, single/multi-mode fiber backbones, enterprise LAN/WAN switching, and high-density RF wireless engineering."
+        },
+        {
+          "code": "L2",
+          "name": "Compute, Storage & Cloud",
+          "detail": "Rack server commissioning, SAN/NAS arrays, VMware & Hyper-V virtualization clusters, and hybrid cloud continuity."
+        },
+        {
+          "code": "L3",
+          "name": "Cyber Defense & Physical Security",
+          "detail": "Next-generation firewalls, zero-trust VLAN segmentation, IP CCTV command rooms, access control, and biometric systems."
+        },
+        {
+          "code": "L4",
+          "name": "Smart ELV & Managed Lifecycle",
+          "detail": "IP telephony, 4K boardroom AV, BMS/PA integration, IT advisory, and proactive SLA-bound annual maintenance."
+        }
+      ]
+    },
+    "projects": {
+      "index": "04",
+      "eyebrow": "Selected Deployments",
+      "title": "Technology systems delivered across the Kingdom.",
+      "description": "Verified enterprise engagements spanning corporate networks, hospital surveillance, smart campus WiFi, industrial server rooms, multi-site ELV, and energy-sector cyber defense.",
+      "viewAll": "View Full Portfolio",
+      "inspectCase": "View Case Study",
+      "scrollHint": "Scroll horizontally to browse deployments"
+    },
+    "industries": {
+      "index": "05",
+      "eyebrow": "Sector Expertise",
+      "title": "Tailored architectures for ten mission-critical industries.",
+      "description": "Every sector operates under distinct uptime, security, and compliance demands. Our engineers adapt topologies to each operational environment.",
+      "viewAll": "Explore All 10 Industries",
+      "keyFocus": "Key Capabilities"
+    },
+    "clients": {
+      "index": "06",
+      "eyebrow": "Clients & Ecosystem",
+      "title": "Trusted by enterprises across Eastern Province and beyond.",
+      "description": "With 80+ clients served across 150+ completed engagements, SINETS maintains strict confidentiality standards and showcases client brand marks only upon formal authorization.",
+      "viewPage": "Clients & Alliances",
+      "authorizedNote": "Client identities remain confidential until written publication approval is granted."
+    },
+    "why": {
+      "index": "07",
+      "eyebrow": "The SINETS Standard",
+      "title": "Why technology leaders partner with SINETS.",
+      "description": "Eight core engineering commitments that guide every design, installation, and maintenance contract we execute."
+    }
+  },
+  "ctaBanner": {
+    "eyebrow": "Start a Technical Conversation",
+    "title": "Ready to modernize your IT, security, or network infrastructure?",
+    "description": "Speak directly with our Dammam engineering desk to review architecture plans, schedule a site survey, or structure an enterprise SLA maintenance contract.",
+    "primary": "Request a Consultation",
+    "secondary": "Call Engineering Desk",
+    "hoursLabel": "Sun – Thu • 8:00 AM – 6:00 PM AST"
+  },
+  "footer": {
+    "description": "SMART INTEGRATION & NETWORK SOLUTIONS (SINETS) delivers reliable, scalable IT infrastructure, network engineering, cloud, cyber security, and smart ELV systems across the Kingdom of Saudi Arabia.",
+    "companyHeading": "Navigation",
+    "capabilitiesHeading": "Core Capabilities",
+    "hqHeading": "Headquarters",
+    "viewAllServices": "All 20 Capabilities",
+    "workingHours": "Working Hours",
+    "sunThu": "Sunday – Thursday: 8:00 AM – 6:00 PM",
+    "friSat": "Friday – Saturday: Closed",
+    "rights": "All Rights Reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms & Conditions",
+    "locationTag": "Dammam, Kingdom of Saudi Arabia"
+  },
+  "about": {
+    "seoTitle": "About Us | SINETS SOLUTIONS — Enterprise Technology Provider in Saudi Arabia",
+    "seoDesc": "Learn about SMART INTEGRATION & NETWORK SOLUTIONS (SINETS), headquartered in Dammam, Saudi Arabia. 150+ projects, 80+ clients, 15+ certified engineers, and 10+ years of IT and network excellence.",
+    "eyebrow": "About SINETS Solutions",
+    "title": "Built on engineering rigor. Focused on connected enterprise performance.",
+    "description": "From our Dammam headquarters, SMART INTEGRATION & NETWORK SOLUTIONS (SINETS) designs, integrates, and sustains modern IT infrastructure, cyber security, and smart ELV systems across Saudi Arabia.",
+    "storyIndex": "01",
+    "storyEyebrow": "Company Profile",
+    "storyTitle": "A dedicated technology partner for critical enterprise operations.",
+    "purposeIndex": "02",
+    "purposeEyebrow": "Purpose & Direction",
+    "purposeTitle": "Clarity of mission. Ambition across the Middle East.",
+    "strengthsIndex": "03",
+    "strengthsEyebrow": "Engineering DNA",
+    "strengthsTitle": "Eight principles that define our delivery.",
+    "accreditationIndex": "04",
+    "accreditationEyebrow": "Standards & Governance",
+    "accreditationTitle": "Compliance & Accreditations Framework",
+    "accreditationDesc": "Official ISO certificates, OEM partner tiers, and Kingdom compliance records are published transparently once verified documents are supplied.",
+    "hqIndex": "05",
+    "hqEyebrow": "Presence",
+    "hqTitle": "Headquartered in Dammam. Serving the entire Kingdom.",
+    "contactCta": "Connect With Our Team",
+    "exploreServices": "Explore Our 20 Services"
+  },
+  "servicesPage": {
+    "seoTitle": "Services & Capabilities | SINETS SOLUTIONS — Saudi Arabia",
+    "seoDesc": "Explore all 20 SINETS technology capabilities across Connectivity & Cabling, Core Infrastructure & Cloud, Cyber Security & Surveillance, and Smart ELV & Managed Support.",
+    "eyebrow": "20 Technology Capabilities",
+    "title": "End-to-end enterprise technology services.",
+    "description": "Organized across four integrated engineering practices — engineered to deploy cleanly, scale securely, and run without interruption.",
+    "searchPlaceholder": "Search services (e.g., Firewall, Cloud, Fiber, WiFi, ELV)...",
+    "showing": "Showing",
+    "of": "of",
+    "capabilities": "capabilities",
+    "noResults": "No services matched your filter. Try clearing the search term or selecting All disciplines.",
+    "clearFilters": "Reset Filters",
+    "viewDetails": "Inspect Capability",
+    "requestQuote": "Request Technical Scope"
+  },
+  "serviceDetail": {
+    "notFoundTitle": "Service Not Found",
+    "notFoundDesc": "The requested service page could not be located in the SINETS capability catalog.",
+    "backToServices": "Back to All Services",
+    "overviewEyebrow": "Technical Overview",
+    "capabilitiesEyebrow": "Core Engineering Deliverables",
+    "applicationsEyebrow": "Enterprise Applications",
+    "industriesEyebrow": "Relevant Industries",
+    "relatedEyebrow": "Complementary Capabilities",
+    "relatedTitle": "Frequently integrated alongside this solution.",
+    "consultCta": "Discuss This Capability",
+    "consultDesc": "Speak with a SINETS solutions engineer to size, architect, or deploy this capability for your organization in Saudi Arabia.",
+    "directContact": "Direct Engineering Desk"
+  },
+  "industriesPage": {
+    "seoTitle": "Industries We Serve | SINETS SOLUTIONS — Saudi Arabia",
+    "seoDesc": "Enterprise IT, networking, cyber security, and ELV technology solutions tailored for 10 critical sectors across Saudi Arabia including Government, Healthcare, Oil & Gas, Finance, and Manufacturing.",
+    "eyebrow": "10 Mission-Critical Sectors",
+    "title": "Technology architectures engineered for your industry.",
+    "description": "Different sectors demand different tolerances for latency, redundancy, security, and uptime. We adapt our 20 capabilities to the operational realities of ten vital Saudi industries.",
+    "keyCapabilities": "Core Technology Stack",
+    "discussSector": "Discuss Sector Requirements",
+    "crossSectorEyebrow": "Cross-Sector Engineering",
+    "crossSectorTitle": "One accountable integrator from blueprint to 24/7 maintenance."
+  },
+  "projectsPage": {
+    "seoTitle": "Projects & Case Studies | SINETS SOLUTIONS — Saudi Arabia",
+    "seoDesc": "Explore verified SINETS technology deployments across Dammam, Khobar, Jubail, Ras Tanura, and Riyadh covering enterprise networks, data centers, WiFi, CCTV, ELV, and cyber security.",
+    "eyebrow": "Deployment Portfolio",
+    "title": "Proven engineering across Saudi Arabia.",
+    "description": "Representative technology implementations spanning corporate headquarters, hospitals, smart campuses, industrial server rooms, retail networks, and energy-sector facilities.",
+    "filterAll": "All Deployments",
+    "viewCase": "Read Case Study",
+    "location": "Location",
+    "sector": "Sector",
+    "discipline": "Discipline",
+    "confidentialNote": "Client names are withheld where non-disclosure applies."
+  },
+  "projectDetail": {
+    "notFoundTitle": "Project Not Found",
+    "notFoundDesc": "The requested project case study could not be found.",
+    "backToProjects": "Back to All Projects",
+    "overviewEyebrow": "Executive Overview",
+    "scopeEyebrow": "Scope of Delivery",
+    "servicesEyebrow": "Capabilities Deployed",
+    "galleryEyebrow": "Visual Architecture",
+    "metaLocation": "Location",
+    "metaRegion": "Region",
+    "metaIndustry": "Industry",
+    "metaCategory": "Primary Discipline",
+    "metaClient": "Client Disclosure",
+    "similarInquiry": "Plan a Similar Deployment",
+    "similarDesc": "Need a comparable architecture for your facility? Our engineering team can prepare a technical assessment and BOQ.",
+    "moreProjectsEyebrow": "Continue Exploring",
+    "moreProjectsTitle": "Other Kingdom Deployments"
+  },
+  "clientsPage": {
+    "seoTitle": "Clients & Technology Partners | SINETS SOLUTIONS — Saudi Arabia",
+    "seoDesc": "SINETS Solutions client sectors and technology alliance framework across Enterprise, Industrial & Energy, Public & Healthcare, and OEM infrastructure partners.",
+    "eyebrow": "Clients & Technology Ecosystem",
+    "title": "Built on long-term enterprise trust and OEM alliances.",
+    "description": "Across 80+ organizations and 150+ projects, we uphold strict client confidentiality while partnering with leading global networking, security, server, and ELV ecosystems.",
+    "statsContext": "Verified Delivery Track Record",
+    "ecosystemTitle": "Authorized Showcase & Partner Matrix",
+    "ecosystemDesc": "Filter reserved showcase tracks by sector or technology alliance category.",
+    "partnerCtaTitle": "Interested in a technology partnership or vendor pre-qualification?",
+    "partnerCtaDesc": "Contact our Dammam office to request our company profile, pre-qualification package, or partnership briefing.",
+    "partnerCtaBtn": "Request Company Profile"
+  },
+  "newsPage": {
+    "seoTitle": "News & Technical Insights | SINETS SOLUTIONS — Saudi Arabia",
+    "seoDesc": "Technical briefings, cybersecurity perspectives, and corporate announcements framework from SMART INTEGRATION & NETWORK SOLUTIONS (SINETS).",
+    "eyebrow": "Newsroom & Technical Briefings",
+    "title": "Perspectives on enterprise infrastructure & cyber resilience.",
+    "description": "Structured editorial channels for SINETS engineering whitepapers, security advisories, and official corporate announcements.",
+    "readMore": "Request Full Briefing",
+    "topics": "Topics",
+    "subscribeTitle": "Need a technical consultation or executive briefing?",
+    "subscribeDesc": "Our engineering team provides tailored assessments on structured cabling standards, firewall architecture, and ELV integration."
+  },
+  "careersPage": {
+    "seoTitle": "Careers at SINETS | Join Our Engineering Team in Dammam, Saudi Arabia",
+    "seoDesc": "Explore engineering and technical career tracks at SMART INTEGRATION & NETWORK SOLUTIONS (SINETS) in Dammam, Saudi Arabia.",
+    "eyebrow": "Careers at SINETS",
+    "title": "Engineer the technology backbone of Saudi enterprises.",
+    "description": "Join a focused team of network architects, cybersecurity specialists, ELV engineers, and SLA support professionals based in Dammam.",
+    "cultureIndex": "01",
+    "cultureEyebrow": "Why SINETS",
+    "cultureTitle": "Real hands-on engineering across mission-critical systems.",
+    "cultureItems": [
+      {
+        "title": "Enterprise-Scale Exposure",
+        "desc": "Work across core switching, server rooms, NGFW security, hospital VMS, and smart campus deployments."
+      },
+      {
+        "title": "Certification & Technical Growth",
+        "desc": "Continuous exposure to modern networking, virtualization, cloud, and structured cabling standards."
+      },
+      {
+        "title": "Direct Impact in the Kingdom",
+        "desc": "Deliver tangible infrastructure reliability for vital industrial, healthcare, and corporate organizations."
+      }
+    ],
+    "rolesIndex": "02",
+    "rolesEyebrow": "Talent Tracks",
+    "rolesTitle": "Engineering & Technical Role Templates",
+    "applyBtn": "Submit CV via Email",
+    "openApplicationTitle": "Spontaneous Engineering Applications",
+    "openApplicationDesc": "Even when specific openings are being finalized, we welcome profiles from certified network, cyber security, server, and ELV engineers in Saudi Arabia.",
+    "openApplicationBtn": "Send Your Profile"
+  },
+  "contactPage": {
+    "seoTitle": "Contact Us & Request a Consultation | SINETS SOLUTIONS — Dammam, Saudi Arabia",
+    "seoDesc": "Contact SMART INTEGRATION & NETWORK SOLUTIONS (SINETS) in Dammam, Saudi Arabia for enterprise IT infrastructure, networking, cyber security, cloud, and ELV consultations.",
+    "eyebrow": "Dammam Headquarters",
+    "title": "Start an engineering consultation.",
+    "description": "Connect with our Dammam engineering desk for architecture reviews, site surveys, RFP specifications, or ongoing AMC support across Saudi Arabia.",
+    "directDesk": "Direct Desk",
+    "channelsIndex": "01",
+    "channelsEyebrow": "Headquarters",
+    "channelsTitle": "Direct Channels",
+    "addressLabel": "Office Address",
+    "phoneLabel": "Telephone",
+    "emailLabel": "Email",
+    "hoursLabel": "Working Hours",
+    "engineerRole": "Project Engineer",
+    "formIndex": "02",
+    "formEyebrow": "Project & Consultation Inquiry",
+    "formTitle": "Request a Technical Consultation",
+    "formDesc": "Share your infrastructure scope or technical objectives and our engineers will respond promptly.",
+    "fullName": "Full Name *",
+    "fullNamePlaceholder": "Your full name",
+    "workEmail": "Work Email *",
+    "workEmailPlaceholder": "name@company.com",
+    "phone": "Phone Number",
+    "phonePlaceholder": "+966 XX XXX XXXX",
+    "company": "Company / Organization",
+    "companyPlaceholder": "Organization name",
+    "capability": "Primary Capability",
+    "capabilityPlaceholder": "Select a capability (optional)",
+    "subject": "Subject *",
+    "subjectPlaceholder": "How can our engineers assist?",
+    "scope": "Project Scope & Location *",
+    "scopePlaceholder": "Describe your facility location in Saudi Arabia, timeline, and technical requirements...",
+    "submit": "Submit Consultation Request",
+    "readyTitle": "Consultation Inquiry Ready",
+    "readyDescPrefix": "Thank you,",
+    "readyDescSuffix": "Because this is a static corporate portal without an automated mail relay, please dispatch your formatted inquiry directly via email or WhatsApp below so our team receives it immediately.",
+    "sendEmail": "Send via Email Client",
+    "sendWhatsapp": "Message via WhatsApp",
+    "editInquiry": "Edit Inquiry"
+  },
+  "legal": {
+    "eyebrow": "Corporate Governance",
+    "privacyTitle": "Privacy Policy",
+    "termsTitle": "Terms & Conditions",
+    "privacySections": [
+      {
+        "heading": "1. Information We Collect",
+        "body": "When you contact SMART INTEGRATION & NETWORK SOLUTIONS (SINETS) via email, telephone, or our consultation inquiry forms, we process only the business contact details you voluntarily supply (such as your name, organization, email address, phone number, and project specifications) to respond to your request."
+      },
+      {
+        "heading": "2. Use & Protection of Data",
+        "body": "Submitted inquiry details are used strictly for technical consultation, project quotation, and customer support within the Kingdom of Saudi Arabia. We do not sell or lease client contact data to third parties."
+      },
+      {
+        "heading": "3. Contact for Privacy Inquiries",
+        "body": "Questions regarding this policy may be directed to info@sinetsolutions.com or Building No. 5461, King Abdulaziz Road, Dammam, Saudi Arabia."
+      }
+    ],
+    "termsSections": [
+      {
+        "heading": "1. Website Scope & Corporate Information",
+        "body": "This website is operated by SMART INTEGRATION & NETWORK SOLUTIONS (SINETS), headquartered at Building No. 5461, King Abdulaziz Road, Dammam, Saudi Arabia. Service descriptions, technical overviews, and portfolio summaries are provided for general corporate information and do not constitute a binding commercial offer."
+      },
+      {
+        "heading": "2. Project Engagements & SLAs",
+        "body": "All engineering deployments, structured cabling installations, cyber security implementations, ELV systems, and Annual Maintenance Contracts (AMC) are governed by formal written proposals, statements of work, and executed agreements between SINETS and the client."
+      },
+      {
+        "heading": "3. Intellectual Property",
+        "body": "All SINETS trademarks, visual designs, and corporate materials on this site remain the property of SMART INTEGRATION & NETWORK SOLUTIONS. For inquiries, contact info@sinetsolutions.com."
+      }
+    ]
+  },
+  "notFound": {
+    "code": "404",
+    "eyebrow": "Route Not Found",
+    "title": "This page does not exist in our network.",
+    "description": "The URL you requested may have moved or been mistyped. Return to the homepage or explore our capabilities and contact desk.",
+    "homeCta": "Return Home",
+    "servicesCta": "Explore Services",
+    "contactCta": "Contact Support"
+  },
+  "placeholder": {
+    "title": "Verified Accuracy Framework — Pending Client Assets",
+    "description": "In accordance with strict corporate accuracy standards, SINETS does not display unverified client logos, fabricated certifications, or fictional news. Slots below are structured templates ready for authorized SINETS assets."
+  },
+  "common": {
+    "learnMore": "Learn More",
+    "all": "All",
+    "back": "Back",
+    "verifiedTrack": "Verified Metrics"
+  }
+}

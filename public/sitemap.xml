@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://www.sinetsolutions.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sinetsolutions.com/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.sinetsolutions.com/?lang=ar"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.sinetsolutions.com/"/>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.sinetsolutions.com/about</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sinetsolutions.com/about"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.sinetsolutions.com/about?lang=ar"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.sinetsolutions.com/services</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sinetsolutions.com/services"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.sinetsolutions.com/services?lang=ar"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.sinetsolutions.com/industries</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sinetsolutions.com/industries"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.sinetsolutions.com/industries?lang=ar"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.sinetsolutions.com/projects</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sinetsolutions.com/projects"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.sinetsolutions.com/projects?lang=ar"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.sinetsolutions.com/clients</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sinetsolutions.com/clients"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.sinetsolutions.com/clients?lang=ar"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.sinetsolutions.com/news</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sinetsolutions.com/news"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.sinetsolutions.com/news?lang=ar"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://www.sinetsolutions.com/careers</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sinetsolutions.com/careers"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.sinetsolutions.com/careers?lang=ar"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://www.sinetsolutions.com/contact</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sinetsolutions.com/contact"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.sinetsolutions.com/contact?lang=ar"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.sinetsolutions.com/privacy-policy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sinetsolutions.com/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.sinetsolutions.com/privacy-policy?lang=ar"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://www.sinetsolutions.com/terms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.sinetsolutions.com/terms"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.sinetsolutions.com/terms?lang=ar"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <!-- Service Detail Pages (20 Capabilities) -->
+  <url><loc>https://www.sinetsolutions.com/services/structured-cabling</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.sinetsolutions.com/services/structured-cabling"/><xhtml:link rel="alternate" hreflang="ar" href="https://www.sinetsolutions.com/services/structured-cabling?lang=ar"/><priority>0.8</priority></url>
+  <url><loc>https://www.sinetsolutions.com/services/network-infrastructure</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.sinetsolutions.com/services/network-infrastructure"/><xhtml:link rel="alternate" hreflang="ar" href="https://www.sinetsolutions.com/services/network-infrastructure?lang=ar"/><priority>0.8</priority></url>
+  <url><loc>https://www.sinetsolutions.com/services/wireless-networking</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.sinetsolutions.com/services/wireless-networking"/><xhtml:link rel="alternate" hreflang="ar" href="https://www.sinetsolutions.com/services/wireless-networking?lang=ar"/><priority>0.8</priority></url>
+  <url><loc>https://www.sinetsolutions.com/services/enterprise-wifi-solutions</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.sinetsolutions.com/services/enterprise-wifi-solutions"/><xhtml:link rel="alternate" hreflang="ar" href="https://www.sinetsolutions.com/services/enterprise-wifi-solutions?lang=ar"/><priority>0.8</priority></url>
+  <url><loc>https://www.sinetsolutions.com/services/server-installation</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.sinetsolutions.com/services/server-installation"/><xhtml:link rel="alternate" hreflang="ar" href="https://www.sinetsolutions.com/services/server-installation?lang=ar"/><priority>0.8</priority></url>
+  <url><loc>https://www.sinetsolutions.com/services/storage-solutions</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.sinetsolutions.com/services/storage-solutions"/><xhtml:link rel="alternate" hreflang="ar" href="https://www.sinetsolutions.com/services/storage-solutions?lang=ar"/><priority>0.8</priority></url>
+  <url><loc>https://www.sinetsolutions.com/services/cloud-services</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.sinetsolutions.com/services/cloud-services"/><xhtml:link rel="alternate" hreflang="ar" href="https://www.sinetsolutions.com/services/cloud-services?lang=ar"/><priority>0.8</priority></url>
+  <url><loc>https://www.sinetsolutions.com/services/virtualization</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.sinetsolutions.com/services/virtualization"/><xhtml:link rel="alternate" hreflang="ar" href="https://www.sinetsolutions.com/services/virtualization?lang=ar"/><priority>0.8</priority></url>
+  <url><loc>https://www.sinetsolutions.com/services/cyber-security</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.sinetsolutions.com/services/cyber-security"/><xhtml:link rel="alternate" hreflang="ar" href="https://www.sinetsolutions.com/services/cyber-security?lang=ar"/><priority>0.8</priority></url>
+  <url><loc>https://www.sinetsolutions.com/services/firewall-solutions</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.sinetsolutions.com/services/firewall-solutions"/><xhtml:link rel="alternate" hreflang="ar" href="https://www.sinetsolutions.com/services/firewall-solutions?lang=ar"/><priority>0.8</priority></url>
+  <url><loc>https://www.sinetsolutions.com/services/cctv-surveillance</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.sinetsolutions.com/services/cctv-surveillance"/><xhtml:link rel="alternate" hreflang="ar" href="https://www.sinetsolutions.com/services/cctv-surveillance?lang=ar"/><priority>0.8</priority></url>
+  <url><loc>https://www.sinetsolutions.com/services/access-control-systems</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.sinetsolutions.com/services/access-control-systems"/><xhtml:link rel="alternate" hreflang="ar" href="https://www.sinetsolutions.com/services/access-control-systems?lang=ar"/><priority>0.8</priority></url>
+  <url><loc>https://www.sinetsolutions.com/services/biometric-attendance</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.sinetsolutions.com/services/biometric-attendance"/><xhtml:link rel="alternate" hreflang="ar" href="https://www.sinetsolutions.com/services/biometric-attendance?lang=ar"/><priority>0.8</priority></url>
+  <url><loc>https://www.sinetsolutions.com/services/ip-telephony</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.sinetsolutions.com/services/ip-telephony"/><xhtml:link rel="alternate" hreflang="ar" href="https://www.sinetsolutions.com/services/ip-telephony?lang=ar"/><priority>0.8</priority></url>
+  <url><loc>https://www.sinetsolutions.com/services/video-conferencing</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.sinetsolutions.com/services/video-conferencing"/><xhtml:link rel="alternate" hreflang="ar" href="https://www.sinetsolutions.com/services/video-conferencing?lang=ar"/><priority>0.8</priority></url>
+  <url><loc>https://www.sinetsolutions.com/services/elv-systems</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.sinetsolutions.com/services/elv-systems"/><xhtml:link rel="alternate" hreflang="ar" href="https://www.sinetsolutions.com/services/elv-systems?lang=ar"/><priority>0.8</priority></url>
+  <url><loc>https://www.sinetsolutions.com/services/amc-support</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.sinetsolutions.com/services/amc-support"/><xhtml:link rel="alternate" hreflang="ar" href="https://www.sinetsolutions.com/services/amc-support?lang=ar"/><priority>0.8</priority></url>
+  <url><loc>https://www.sinetsolutions.com/services/it-consulting</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.sinetsolutions.com/services/it-consulting"/><xhtml:link rel="alternate" hreflang="ar" href="https://www.sinetsolutions.com/services/it-consulting?lang=ar"/><priority>0.8</priority></url>
+  <url><loc>https://www.sinetsolutions.com/services/system-integration</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.sinetsolutions.com/services/system-integration"/><xhtml:link rel="alternate" hreflang="ar" href="https://www.sinetsolutions.com/services/system-integration?lang=ar"/><priority>0.8</priority></url>
+  <url><loc>https://www.sinetsolutions.com/services/annual-maintenance</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.sinetsolutions.com/services/annual-maintenance"/><xhtml:link rel="alternate" hreflang="ar" href="https://www.sinetsolutions.com/services/annual-maintenance?lang=ar"/><priority>0.8</priority></url>
+  <!-- Project Detail Pages -->
+  <url><loc>https://www.sinetsolutions.com/projects/corporate-network-infrastructure-dammam</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.sinetsolutions.com/projects/corporate-network-infrastructure-dammam"/><xhtml:link rel="alternate" hreflang="ar" href="https://www.sinetsolutions.com/projects/corporate-network-infrastructure-dammam?lang=ar"/><priority>0.8</priority></url>
+  <url><loc>https://www.sinetsolutions.com/projects/hospital-security-surveillance-khobar</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.sinetsolutions.com/projects/hospital-security-surveillance-khobar"/><xhtml:link rel="alternate" hreflang="ar" href="https://www.sinetsolutions.com/projects/hospital-security-surveillance-khobar?lang=ar"/><priority>0.8</priority></url>
+  <url><loc>https://www.sinetsolutions.com/projects/smart-campus-wifi-riyadh</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.sinetsolutions.com/projects/smart-campus-wifi-riyadh"/><xhtml:link rel="alternate" hreflang="ar" href="https://www.sinetsolutions.com/projects/smart-campus-wifi-riyadh?lang=ar"/><priority>0.8</priority></url>
+  <url><loc>https://www.sinetsolutions.com/projects/data-center-server-room-jubail</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.sinetsolutions.com/projects/data-center-server-room-jubail"/><xhtml:link rel="alternate" hreflang="ar" href="https://www.sinetsolutions.com/projects/data-center-server-room-jubail?lang=ar"/><priority>0.8</priority></url>
+  <url><loc>https://www.sinetsolutions.com/projects/retail-chain-elv-eastern-province</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.sinetsolutions.com/projects/retail-chain-elv-eastern-province"/><xhtml:link rel="alternate" hreflang="ar" href="https://www.sinetsolutions.com/projects/retail-chain-elv-eastern-province?lang=ar"/><priority>0.8</priority></url>
+  <url><loc>https://www.sinetsolutions.com/projects/oil-gas-cyber-security-ras-tanura</loc><xhtml:link rel="alternate" hreflang="en" href="https://www.sinetsolutions.com/projects/oil-gas-cyber-security-ras-tanura"/><xhtml:link rel="alternate" hreflang="ar" href="https://www.sinetsolutions.com/projects/oil-gas-cyber-security-ras-tanura?lang=ar"/><priority>0.8</priority></url>
+</urlset>
