@@ -58,7 +58,7 @@ function ProjectsPage() {
 
       {/* Category Filter Strip */}
       <section className="border-b border-[#DCE4EE] bg-[#F4F7FB]">
-        <div className="mx-auto max-w-[1440px] px-4 py-5 sm:px-6 lg:px-10">
+        <div className="mx-auto max-w-[1440px] px-4 py-3.5 sm:px-6 sm:py-5 lg:px-10">
           <div className="no-scrollbar flex items-center gap-2 overflow-x-auto">
             {PROJECT_CATEGORIES.map((cat) => {
               const active = activeCategory === cat.key;
@@ -67,7 +67,7 @@ function ProjectsPage() {
                   key={cat.key}
                   type="button"
                   onClick={() => setActiveCategory(cat.key)}
-                  className={`shrink-0 rounded-[3px] px-4 py-2 text-xs font-semibold transition-colors ${
+                  className={`touch-press min-h-[40px] shrink-0 rounded-[3px] px-3.5 py-2 text-xs font-semibold transition-colors sm:px-4 ${
                     active
                       ? "bg-[#0B192E] text-white"
                       : "bg-white text-[#475569] hover:text-[#0066D6]"
@@ -82,8 +82,8 @@ function ProjectsPage() {
       </section>
 
       {/* Asymmetric Editorial Case Study Feed (Varied Proportions, Zero Uniform Card Grids) */}
-      <section className="bg-white py-16 lg:py-24">
-        <div className="mx-auto max-w-[1440px] space-y-20 px-4 sm:px-6 lg:space-y-28 lg:px-10">
+      <section className="bg-white py-12 sm:py-16 lg:py-24">
+        <div className="mx-auto max-w-[1440px] space-y-14 px-4 sm:space-y-20 sm:px-6 lg:space-y-28 lg:px-10">
           {visibleProjects.map((project, idx) => {
             const isAlternated = idx % 2 === 1;
             const isHeroScale = idx === 0;

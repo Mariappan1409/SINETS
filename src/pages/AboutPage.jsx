@@ -57,7 +57,7 @@ function AboutPage() {
       />
 
       {/* 01 — Editorial Narrative & Visual Spread */}
-      <section className="bg-white py-20 lg:py-28">
+      <section className="bg-white py-14 sm:py-20 lg:py-28">
         <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-10">
           <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-16">
             <div className="lg:col-span-6">
@@ -120,7 +120,7 @@ function AboutPage() {
       </section>
 
       {/* 02 — Midnight Mission & Vision Diptych */}
-      <section className="tech-grid-dark bg-[#060D1A] py-20 text-white lg:py-28">
+      <section className="tech-grid-dark bg-[#060D1A] py-14 text-white sm:py-20 lg:py-28">
         <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-10">
           <SectionHeader
             index={t("about.purposeIndex")}
@@ -152,7 +152,7 @@ function AboutPage() {
       </section>
 
       {/* 03 — Eight Engineering Commitments (Minimal Typographic List) */}
-      <section className="bg-[#F4F7FB] py-20 lg:py-28">
+      <section className="bg-[#F4F7FB] py-14 sm:py-20 lg:py-28">
         <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-10">
           <SectionHeader
             index={t("about.strengthsIndex")}
@@ -183,7 +183,7 @@ function AboutPage() {
       </section>
 
       {/* 04 — Accreditations & Governance Framework */}
-      <section className="bg-white py-20 lg:py-24">
+      <section className="bg-white py-14 sm:py-20 lg:py-24">
         <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-10">
           <SectionHeader
             index={t("about.accreditationIndex")}
@@ -218,7 +218,7 @@ function AboutPage() {
       </section>
 
       {/* 05 — Dammam Headquarters Presence */}
-      <section className="border-t border-[#DCE4EE] bg-[#F4F7FB] py-20 lg:py-24">
+      <section className="border-t border-[#DCE4EE] bg-[#F4F7FB] py-14 sm:py-20 lg:py-24">
         <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-10">
           <div className="grid items-center gap-12 lg:grid-cols-12">
             <div className="lg:col-span-5">

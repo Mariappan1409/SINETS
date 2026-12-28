@@ -1,10 +1,10 @@
-import heroNetwork from "../assets/images/tech-hero-network.jpg";
-import datacenterCore from "../assets/images/tech-datacenter-core.jpg";
-import cybersecurityOps from "../assets/images/tech-cybersecurity-ops.jpg";
-import cloudEnterprise from "../assets/images/tech-cloud-enterprise.jpg";
-import smartElvCommand from "../assets/images/tech-smart-elv-command.jpg";
-import wirelessCampus from "../assets/images/tech-wireless-campus.jpg";
-import networkSwitches from "../assets/images/tech-network-switches.jpg";
+import heroNetwork from "../assets/images/tech-hero-network.webp";
+import datacenterCore from "../assets/images/tech-datacenter-core.webp";
+import cybersecurityOps from "../assets/images/tech-cybersecurity-ops.webp";
+import cloudEnterprise from "../assets/images/tech-cloud-enterprise.webp";
+import smartElvCommand from "../assets/images/tech-smart-elv-command.webp";
+import wirelessCampus from "../assets/images/tech-wireless-campus.webp";
+import networkSwitches from "../assets/images/tech-network-switches.webp";
 import sinetsLogo from "../assets/images/sinets-logo.png";
 
 export const MEDIA = {

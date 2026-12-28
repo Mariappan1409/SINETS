@@ -53,7 +53,7 @@ function CareersPage() {
       />
 
       {/* 01 — Engineering Culture Editorial Split */}
-      <section className="bg-white py-20 lg:py-28">
+      <section className="bg-white py-14 sm:py-20 lg:py-28">
         <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-10">
           <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-16">
             <div className="lg:col-span-6">
@@ -100,7 +100,7 @@ function CareersPage() {
       </section>
 
       {/* 02 — Structured Role Templates Ledger */}
-      <section className="border-t border-[#DCE4EE] bg-[#F4F7FB] py-20 lg:py-28">
+      <section className="border-t border-[#DCE4EE] bg-[#F4F7FB] py-14 sm:py-20 lg:py-28">
         <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-10">
           <SectionHeader
             index={t("careersPage.rolesIndex")}

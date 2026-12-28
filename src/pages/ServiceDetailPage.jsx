@@ -105,11 +105,11 @@ function ServiceDetailPage() {
       />
 
       {/* Editorial Service Storytelling */}
-      <section className="bg-white py-16 lg:py-24">
+      <section className="bg-white py-12 sm:py-16 lg:py-24">
         <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-10">
-          <div className="grid gap-14 lg:grid-cols-12">
+          <div className="grid gap-10 lg:grid-cols-12 lg:gap-14">
             {/* Main Technical Narrative */}
-            <div className="space-y-14 lg:col-span-8">
+            <div className="min-w-0 space-y-10 sm:space-y-14 lg:col-span-8">
               <Reveal>
                 <p className="font-mono text-xs font-semibold uppercase tracking-[0.2em] text-[#0066D6]">
                   {t("serviceDetail.overviewEyebrow")}
@@ -199,7 +199,7 @@ function ServiceDetailPage() {
                   <div className="mt-7 space-y-3">
                     <Link
                       to={`/contact?service=${encodeURIComponent(service.title.en)}`}
-                      className="flex w-full items-center justify-center gap-2 rounded-[3px] bg-[#0066D6] px-6 py-3.5 text-xs font-semibold uppercase tracking-[0.15em] text-white transition-colors hover:bg-[#1AA3FF] hover:text-[#060D1A]"
+                      className="btn-tech-primary flex min-h-[48px] w-full items-center justify-center gap-2 rounded-[3px] px-6 py-3.5 text-xs font-semibold uppercase tracking-[0.15em] text-white"
                     >
                       {t("servicesPage.requestQuote")}
                       <DirectionalArrow variant="up-right" className="h-4 w-4" />
@@ -207,7 +207,7 @@ function ServiceDetailPage() {
 
                     <a
                       href={COMPANY.contact.phoneHref}
-                      className="flex w-full items-center justify-center gap-2 rounded-[3px] border border-white/20 px-6 py-3.5 text-xs font-semibold text-white transition-colors hover:border-[#14C8B8]"
+                      className="touch-press flex min-h-[48px] w-full items-center justify-center gap-2 rounded-[3px] border border-white/20 px-6 py-3.5 text-xs font-semibold text-white transition-colors hover:border-[#14C8B8]"
                     >
                       <Phone className="h-3.5 w-3.5 text-[#14C8B8]" />
                       <span dir="ltr">{COMPANY.contact.phoneDisplay}</span>

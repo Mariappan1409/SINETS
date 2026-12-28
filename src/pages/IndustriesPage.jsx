@@ -49,7 +49,7 @@ function IndustriesPage() {
       />
 
       {/* Alternating Split-Screen Editorial Sector Chapters */}
-      <section className="bg-white py-16 lg:py-24">
+      <section className="bg-white py-10 sm:py-16 lg:py-24">
         <div className="mx-auto max-w-[1440px] divide-y divide-[#DCE4EE] px-4 sm:px-6 lg:px-10">
           {INDUSTRIES.map((ind, idx) => {
             const isEven = idx % 2 === 1;
@@ -57,7 +57,7 @@ function IndustriesPage() {
               <article
                 key={ind.slug}
                 id={ind.slug}
-                className="grid items-center gap-10 py-14 first:pt-4 lg:grid-cols-12 lg:gap-16 lg:py-20"
+                className="grid items-center gap-7 py-10 first:pt-2 sm:gap-10 sm:py-14 lg:grid-cols-12 lg:gap-16 lg:py-20"
               >
                 <div className={`lg:col-span-6 ${isEven ? "lg:order-2" : ""}`}>
                   <ImageMaskReveal className="aspect-[16/10] w-full bg-[#060D1A]">

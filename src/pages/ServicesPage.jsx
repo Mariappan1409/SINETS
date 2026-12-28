@@ -86,17 +86,17 @@ function ServicesPage() {
             <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-[#14C8B8]">
               {t("hero.disciplinesLabel")}
             </p>
-            <p className="mt-1.5 text-lg font-semibold text-white">
+            <p className="mt-1 text-lg font-semibold text-white">
               {t("hero.disciplinesValue")}
             </p>
           </div>
         }
       />
 
-      {/* Sticky Filter & Search Control Bar */}
-      <section className="sticky top-[72px] z-30 border-b border-[#DCE4EE] bg-white/96 backdrop-blur-md">
-        <div className="mx-auto flex max-w-[1440px] flex-col gap-4 px-4 py-4 sm:px-6 lg:flex-row lg:items-center lg:justify-between lg:px-10">
-          <div className="no-scrollbar flex items-center gap-2 overflow-x-auto pb-1 lg:pb-0">
+      {/* Responsive Filter & Search Control Bar — Non-blocking on Mobile, Sticky on Desktop */}
+      <section className="border-b border-[#DCE4EE] bg-white/96 backdrop-blur-md lg:sticky lg:top-[72px] lg:z-30">
+        <div className="mx-auto flex max-w-[1440px] flex-col gap-3 px-4 py-3.5 sm:px-6 sm:py-4 lg:flex-row lg:items-center lg:justify-between lg:px-10">
+          <div className="no-scrollbar flex items-center gap-2 overflow-x-auto pb-0.5 lg:pb-0">
             {SERVICE_CATEGORIES.map((cat) => {
               const active = selectedCategory === cat.key;
               return (
@@ -104,7 +104,7 @@ function ServicesPage() {
                   key={cat.key}
                   type="button"
                   onClick={() => setSelectedCategory(cat.key)}
-                  className={`shrink-0 rounded-[3px] px-4 py-2 text-xs font-semibold transition-colors ${
+                  className={`touch-press min-h-[40px] shrink-0 rounded-[3px] px-3.5 py-2 text-xs font-semibold transition-colors sm:px-4 ${
                     active
                       ? "bg-[#0B192E] text-white"
                       : "bg-[#F4F7FB] text-[#475569] hover:bg-[#EAF0F7] hover:text-[#0B192E]"
@@ -123,14 +123,14 @@ function ServicesPage() {
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder={t("servicesPage.searchPlaceholder")}
-              className="w-full rounded-[3px] border border-[#DCE4EE] bg-[#F4F7FB] py-2.5 ps-10 pe-9 text-sm text-[#0F172A] placeholder:text-slate-400 focus:border-[#0066D6] focus:bg-white focus:outline-none"
+              className="w-full rounded-[3px] border border-[#DCE4EE] bg-[#F4F7FB] py-2.5 ps-10 pe-9 text-base text-[#0F172A] placeholder:text-slate-400 focus:border-[#0066D6] focus:bg-white focus:outline-none sm:text-sm"
             />
             {query && (
               <button
                 type="button"
                 onClick={() => setQuery("")}
                 aria-label="Clear search"
-                className="absolute top-1/2 end-3 -translate-y-1/2 text-slate-400 hover:text-[#0F172A]"
+                className="absolute top-1/2 end-3 -translate-y-1/2 p-1 text-slate-400 hover:text-[#0F172A]"
               >
                 <X className="h-4 w-4" />
               </button>
@@ -139,38 +139,37 @@ function ServicesPage() {
         </div>
       </section>
 
-      {/* Editorial Discipline Chapters (Split Visual Stage + Numbered Capability Index) */}
-      <section className="bg-white py-16 lg:py-24">
+      {/* Editorial Discipline Chapters */}
+      <section className="bg-white py-12 sm:py-16 lg:py-24">
         <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-10">
-          <p className="mb-12 font-mono text-xs uppercase tracking-[0.18em] text-[#64748B]">
+          <p className="mb-8 font-mono text-xs uppercase tracking-[0.16em] text-[#64748B] sm:mb-12">
             {t("servicesPage.showing")} {filteredServices.length} {t("servicesPage.of")}{" "}
             {SERVICES.length} {t("servicesPage.capabilities")}
           </p>
 
           {groupedDisciplines.length === 0 ? (
-            <div className="border border-[#DCE4EE] bg-[#F4F7FB] p-12 text-center">
-              <p className="text-base text-[#475569]">{t("servicesPage.noResults")}</p>
+            <div className="border border-[#DCE4EE] bg-[#F4F7FB] p-8 text-center sm:p-12">
+              <p className="text-sm text-[#475569] sm:text-base">{t("servicesPage.noResults")}</p>
               <button
                 type="button"
                 onClick={() => {
                   setSelectedCategory("All");
                   setQuery("");
                 }}
-                className="mt-5 rounded-[3px] bg-[#0B192E] px-5 py-2.5 text-xs font-semibold uppercase tracking-wider text-white hover:bg-[#0066D6]"
+                className="mt-5 min-h-[44px] rounded-[3px] bg-[#0B192E] px-5 py-2.5 text-xs font-semibold uppercase tracking-wider text-white hover:bg-[#0066D6]"
               >
                 {t("servicesPage.clearFilters")}
               </button>
             </div>
           ) : (
-            <div className="space-y-24 lg:space-y-32">
+            <div className="space-y-16 sm:space-y-24 lg:space-y-32">
               {groupedDisciplines.map((group, groupIdx) => {
                 const isReversed = groupIdx % 2 === 1;
                 return (
                   <div
                     key={group.key}
-                    className="grid items-start gap-10 border-t border-[#DCE4EE] pt-12 lg:grid-cols-12 lg:gap-14"
+                    className="grid items-start gap-8 border-t border-[#DCE4EE] pt-10 sm:gap-10 sm:pt-12 lg:grid-cols-12 lg:gap-14"
                   >
-                    {/* Visual Discipline Lead Column */}
                     <div
                       className={`lg:sticky lg:top-40 lg:col-span-5 ${
                         isReversed ? "lg:order-2" : ""
@@ -182,44 +181,44 @@ function ServicesPage() {
                       <h2 className="mt-2 text-2xl font-semibold tracking-tight text-[#0B192E] sm:text-3xl">
                         {pick(group)}
                       </h2>
-                      <p className="mt-3 text-sm leading-relaxed text-[#475569] sm:text-base">
+                      <p className="mt-2.5 text-sm leading-relaxed text-[#475569] sm:mt-3 sm:text-base">
                         {pick(group.tagline)}
                       </p>
 
-                      <ImageMaskReveal className="mt-6 aspect-[16/10] w-full bg-[#060D1A]">
+                      <ImageMaskReveal className="mt-5 aspect-[16/10] w-full bg-[#060D1A] sm:mt-6">
                         <img
                           src={group.image}
                           alt={pick(group)}
                           className="h-full w-full object-cover object-center"
                           loading="lazy"
+                          decoding="async"
                         />
                       </ImageMaskReveal>
                     </div>
 
-                    {/* Numbered Editorial Capability Rows */}
                     <div className={`lg:col-span-7 ${isReversed ? "lg:order-1" : ""}`}>
                       <div className="divide-y divide-[#DCE4EE] border-b border-[#DCE4EE]">
                         {group.services.map((svc) => (
-                          <Reveal key={svc.slug} y={14}>
+                          <Reveal key={svc.slug} y={12}>
                             <Link
                               to={`/services/${svc.slug}`}
-                              className="group flex items-start justify-between gap-5 py-6 transition-colors hover:bg-[#F4F7FB]/70 sm:px-4"
+                              className="touch-press group flex items-start justify-between gap-4 py-5 transition-colors hover:bg-[#F4F7FB]/70 sm:gap-5 sm:px-4 sm:py-6"
                             >
-                              <div className="flex items-start gap-4 sm:gap-5">
+                              <div className="flex min-w-0 items-start gap-3.5 sm:gap-5">
                                 <span className="mt-1 font-mono text-xs font-semibold text-[#0D9488] tabular-nums">
                                   {svc.id}
                                 </span>
-                                <span className="mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center bg-[#F4F7FB] text-[#0066D6] transition-colors group-hover:bg-[#0066D6] group-hover:text-white">
-                                  <ServiceIcon name={svc.iconName} className="h-4.5 w-4.5" />
+                                <span className="mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-[3px] bg-[#F4F7FB] text-[#0066D6] transition-colors group-hover:bg-[#0066D6] group-hover:text-white">
+                                  <ServiceIcon name={svc.iconName} className="h-4 w-4" />
                                 </span>
-                                <div>
-                                  <h3 className="text-lg font-semibold text-[#0B192E] transition-colors group-hover:text-[#0066D6]">
+                                <div className="min-w-0">
+                                  <h3 className="text-base font-semibold text-[#0B192E] transition-colors group-hover:text-[#0066D6] sm:text-lg">
                                     {pick(svc.title)}
                                   </h3>
-                                  <p className="mt-1.5 text-sm leading-relaxed text-[#475569]">
+                                  <p className="mt-1 text-sm leading-relaxed text-[#475569]">
                                     {pick(svc.shortDescription)}
                                   </p>
-                                  <span className="mt-3 inline-flex items-center gap-1.5 font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-[#0066D6]">
+                                  <span className="mt-2.5 inline-flex items-center gap-1.5 font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-[#0066D6]">
                                     {t("servicesPage.viewDetails")}
                                     <DirectionalArrow variant="right" className="h-3.5 w-3.5" />
                                   </span>
@@ -228,7 +227,7 @@ function ServicesPage() {
 
                               <DirectionalArrow
                                 variant="up-right"
-                                className="mt-2 h-5 w-5 shrink-0 text-slate-300 transition-colors group-hover:text-[#0066D6]"
+                                className="mt-2 h-4 w-4 shrink-0 text-slate-300 transition-colors group-hover:text-[#0066D6] sm:h-5 sm:w-5"
                               />
                             </Link>
                           </Reveal>

@@ -77,7 +77,7 @@ function ClientsPage() {
       </section>
 
       {/* Monochrome Hairline Client & Technology Alliance Wall */}
-      <section className="bg-white py-20 lg:py-28">
+      <section className="bg-white py-14 sm:py-20 lg:py-28">
         <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-10">
           <SectionHeader
             index="01"
@@ -99,7 +99,7 @@ function ClientsPage() {
                   key={cat.key}
                   type="button"
                   onClick={() => setActiveCategory(cat.key)}
-                  className={`shrink-0 rounded-[3px] px-4 py-2 text-xs font-semibold transition-colors ${
+                  className={`touch-press min-h-[40px] shrink-0 rounded-[3px] px-3.5 py-2 text-xs font-semibold transition-colors sm:px-4 ${
                     active
                       ? "bg-[#0B192E] text-white"
                       : "bg-[#F4F7FB] text-[#475569] hover:text-[#0066D6]"

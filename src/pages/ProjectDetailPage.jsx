@@ -117,10 +117,10 @@ function ProjectDetailPage() {
       </section>
 
       {/* Project-Focused Editorial Case Body */}
-      <section className="bg-white py-16 lg:py-24">
+      <section className="bg-white py-12 sm:py-16 lg:py-24">
         <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-10">
-          <div className="grid gap-14 lg:grid-cols-12">
-            <div className="space-y-14 lg:col-span-8">
+          <div className="grid gap-10 lg:grid-cols-12 lg:gap-14">
+            <div className="min-w-0 space-y-10 sm:space-y-14 lg:col-span-8">
               <Reveal>
                 <p className="font-mono text-xs font-semibold uppercase tracking-[0.2em] text-[#0066D6]">
                   {t("projectDetail.overviewEyebrow")}
@@ -203,7 +203,7 @@ function ProjectDetailPage() {
                 </p>
                 <Link
                   to={`/contact?project=${encodeURIComponent(project.title.en)}`}
-                  className="mt-6 flex w-full items-center justify-center gap-2 rounded-[3px] bg-[#0066D6] px-6 py-3.5 text-xs font-semibold uppercase tracking-[0.15em] text-white transition-colors hover:bg-[#1AA3FF] hover:text-[#060D1A]"
+                  className="btn-tech-primary mt-6 flex min-h-[48px] w-full items-center justify-center gap-2 rounded-[3px] px-6 py-3.5 text-xs font-semibold uppercase tracking-[0.15em] text-white"
                 >
                   {t("nav.ctaFull")}
                   <DirectionalArrow variant="up-right" className="h-4 w-4" />

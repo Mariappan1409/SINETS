@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 @theme {
-  /* SINETS International Technology Brand Palette — harmonized with official SINETS logo */
+  /* SINETS International Technology Brand Palette — Deep Navy, Electric Blue, Teal, Cyan & Restrained Violet */
   --color-midnight: #060D1A;
   --color-navy: #0B192E;
   --color-navy-elevated: #102340;
@@ -9,8 +9,10 @@
   --color-tech-blue: #0066D6;
   --color-tech-blue-hover: #0052B0;
   --color-electric: #1AA3FF;
+  --color-cyan-glow: #22D3EE;
   --color-teal: #0D9488;
   --color-teal-bright: #14C8B8;
+  --color-violet-accent: #7C3AED;
   --color-surface: #FFFFFF;
   --color-cool-grey: #F4F7FB;
   --color-cool-grey-2: #EAF0F7;
@@ -30,6 +32,7 @@
     background-color: var(--color-surface);
     color: var(--color-charcoal);
     font-family: var(--font-sans);
+    -webkit-tap-highlight-color: transparent;
   }
 
   html[dir="rtl"] {
@@ -39,53 +42,114 @@
   body {
     background-color: var(--color-surface);
     color: var(--color-charcoal);
-    overflow-x: hidden;
+    overflow-x: clip;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     text-align: start;
   }
 
-  /* Arabic typographic refinement: disable Latin letter-spacing and uppercase transforms */
-  html[dir="rtl"] .tracking-eyebrow,
-  html[dir="rtl"] .uppercase {
-    letter-spacing: 0 !important;
-    text-transform: none !important;
-  }
-
-  html[dir="rtl"] .font-mono {
-    font-family: var(--font-arabic);
-  }
-
-  /* Accessible focus styling */
   :focus-visible {
     outline: 2px solid var(--color-electric);
     outline-offset: 2px;
   }
 }
 
+/* Arabic typographic refinement (unlayered so it overrides Tailwind utility tracking/uppercase cleanly in RTL) */
+html[dir="rtl"] [class*="tracking-"],
+html[dir="rtl"] .uppercase {
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+}
+
+html[dir="rtl"] .font-mono {
+  font-family: var(--font-arabic);
+}
+
 /* Precision engineering optical grid patterns (light & midnight) */
 .tech-grid-light {
   background-image:
-    linear-gradient(to right, rgba(11, 25, 46, 0.045) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(11, 25, 46, 0.045) 1px, transparent 1px);
-  background-size: 72px 72px;
+    linear-gradient(to right, rgba(11, 25, 46, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(11, 25, 46, 0.04) 1px, transparent 1px);
+  background-size: 64px 64px;
 }
 
 .tech-grid-dark {
   background-image:
-    linear-gradient(to right, rgba(26, 163, 255, 0.06) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(26, 163, 255, 0.06) 1px, transparent 1px);
-  background-size: 72px 72px;
+    linear-gradient(to right, rgba(26, 163, 255, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(26, 163, 255, 0.055) 1px, transparent 1px);
+  background-size: 64px 64px;
 }
 
-/* Subtle brand optical beam accent echoing the SINETS blue-to-teal top rule */
+/* Animated colorful technology optical beam (Electric Blue -> Cyan -> Teal -> Restrained Violet) */
+@keyframes sinetsBeamShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
 .sinets-beam {
   height: 2px;
-  background: linear-gradient(90deg, #0066D6 0%, #1AA3FF 48%, #14C8B8 100%);
+  background: linear-gradient(90deg, #0066D6 0%, #1AA3FF 30%, #14C8B8 65%, #7C3AED 100%);
+  background-size: 220% 100%;
+  animation: sinetsBeamShift 9s ease-in-out infinite;
 }
 
 html[dir="rtl"] .sinets-beam {
-  background: linear-gradient(270deg, #0066D6 0%, #1AA3FF 48%, #14C8B8 100%);
+  background: linear-gradient(270deg, #0066D6 0%, #1AA3FF 30%, #14C8B8 65%, #7C3AED 100%);
+  background-size: 220% 100%;
+}
+
+/* Mobile-safe lightweight radial tech orbs (zero expensive GPU blur filters) */
+.tech-orb-blue {
+  background: radial-gradient(
+    circle,
+    rgba(26, 163, 255, 0.24) 0%,
+    rgba(0, 102, 214, 0.09) 42%,
+    transparent 72%
+  );
+}
+
+.tech-orb-teal-violet {
+  background: radial-gradient(
+    circle,
+    rgba(20, 200, 184, 0.2) 0%,
+    rgba(124, 58, 237, 0.12) 45%,
+    transparent 74%
+  );
+}
+
+/* Interactive button shimmer sheen on hover/tap */
+.btn-tech-primary {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(115deg, #0066D6 0%, #0A7AE8 55%, #0D9488 100%);
+  background-size: 160% 100%;
+  transition: background-position 0.35s ease, transform 0.18s ease, box-shadow 0.25s ease;
+}
+
+@media (hover: hover) {
+  .btn-tech-primary:hover {
+    background-position: 100% 0;
+    box-shadow: 0 12px 28px -10px rgba(0, 102, 214, 0.55);
+  }
+}
+
+.btn-tech-primary:active {
+  transform: scale(0.98);
+}
+
+/* Subtle interactive press feedback for touch devices */
+.touch-press {
+  transition: transform 0.16s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+.touch-press:active {
+  transform: scale(0.985);
 }
 
 /* Editorial horizontal scroll rail styling */
@@ -105,5 +169,12 @@ html[dir="rtl"] .rtl-flip {
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+  .sinets-beam {
+    animation: none;
+  }
+  .btn-tech-primary:active,
+  .touch-press:active {
+    transform: none;
   }
 }
